@@ -1,0 +1,171 @@
+<resources>
+    <string name="app_name">KifaruWellness</string>
+    <string name="healthy_recipes">
+Healthy Recipes  \n
+
+1. Fruit Salad \n
+A mix of fresh fruits like bananas, apples, and oranges. A mix of fresh fruits like bananas, apples, and oranges. A mix of fresh fruits like bananas, apples, and oranges. A mix of fresh fruits like bananas, apples, and oranges. \n\n\n
+
+2. Grilled Chicken \n
+Low-fat grilled chicken served with vegetables. \n\n\n
+
+3. Vegetable Stir Fry  \n
+Carrots, broccoli, and peppers cooked lightly.  \n\n\n
+
+4. Oatmeal Breakfast  \n
+Oats with milk and fruits.  \n\n\n
+
+5. Avocado Toast \n
+Whole grain bread topped with avocado.  \n\n\n
+
+6. Boiled Eggs  \n
+Rich in protein and easy to prepare. \n\n\n
+
+7. Smoothie Bowl \n
+Blended fruits with yogurt and nuts.  \n\n\n
+
+8. Brown Rice and Beans  \n
+Healthy and full of fiber.  \n\n\n
+
+9. Baked Fish  \n
+Fish baked with lemon and spices.  \n\n\n
+
+10. Greek Yogurt with Honey  \n
+Good for digestion and very nutritious. \n\n\n
+</string>
+
+    <string name="nutrition">
+Nutrition Advice \n\n
+
+1. Fruit Salad \n
+A mix of fresh fruits like bananas, apples, and oranges. Great for vitamins, minerals, and fiber.\n\n\n
+
+2. Grilled Chicken \n
+Low-fat grilled chicken served with vegetables. Excellent source of lean protein.\n\n\n
+
+3. Vegetable Stir Fry \n
+Carrots, broccoli, and peppers cooked lightly. Packed with antioxidants and fiber.\n\n\n
+
+4. Oatmeal Breakfast \n
+Oats with milk and fruits. Supports heart health and keeps you full.\n\n\n
+
+5. Avocado Toast \n
+Whole grain bread topped with avocado. Rich in healthy fats and fiber.\n\n\n
+
+6. Boiled Eggs \n
+Rich in protein and easy to prepare. Helps muscle growth and brain function.\n\n\n
+
+7. Smoothie Bowl \n
+Blended fruits with yogurt and nuts. Provides protein, vitamins, and probiotics.\n\n\n
+
+8. Brown Rice and Beans \n
+Healthy and full of fiber. Great combination of complex carbs and protein.\n\n\n
+
+9. Baked Fish \n
+Fish baked with lemon and  spices. Excellent omega-3 fatty acids source.\n\n\n
+
+10. Greek Yogurt with Honey \n
+Good for digestion and very nutritious. Rich in protein and probiotics.\n\n\n
+
+11. Almonds \n
+A handful of almonds daily. Supports heart health and keeps you energized.\n\n\n
+
+12. Spinach Salad \n
+Spinach, cherry tomatoes, cucumbers, and olive oil. High in iron and vitamins.\n\n\n
+
+13. Quinoa Bowl \n
+Quinoa with vegetables and chickpeas. Complete protein with fiber.\n\n\n
+
+14. Cottage Cheese \n
+Low-fat cottage cheese with fruits. High protein and calcium.\n\n\n
+
+15. Lentil Soup \n
+Warm lentil soup with spices. Excellent source of plant protein and fiber.\n\n\n
+
+16. Berries Mix \n
+Blueberries, raspberries, and strawberries. Rich in antioxidants and vitamins.\n\n\n
+
+17. Sweet Potato \n
+Baked sweet potato. High in fiber and vitamin A.\n\n\n
+
+18. Chia Pudding \n
+Chia seeds soaked in milk or yogurt. Rich in omega-3s and fiber.\n\n\n
+
+19. Turkey Wrap \n
+Whole wheat wrap with turkey and veggies. Lean protein and complex carbs.\n\n\n
+
+20. Green Tea\n
+Unsweetened green tea. Boosts metabolism and rich in antioxidants.\n\n\n
+</string>
+
+    <string name="meditation">
+        Meditation Activity \n\n
+        1.When you meditate your relax your mind.\n
+        You can meditate by exercising both physically and mentally thus helping the body to relax.\n\n\n
+        2.Meditation boosts confidence and composure.\n
+        Meditation builds confidence and composure thus enabling opportunities to open  up.\n\n\n
+        3.It results in wise and decisive choices.\n
+        Meditation results in knowledgeable decision and choice making based on the outcomes.\n\n\n
+        4.Relieves Stress and relaxes the muscles.\n
+        Meditation extinguishes stress and relaxes the muscles.\n\n\n
+        5.Helps in focusing on important work.\n
+        Meditation helps in giving priority to important work at large.\n\n\n
+        6.Is only advised for people between 30 and60n\n
+        Meditation is advised hor people who are30 to 60 as these are the people working to feed their families.\n\n\n
+
+
+
+    </string>
+    <string name="Hydration">
+        Welcome to Hydration Activity \n\n\n
+        1. It is advised to take plenty of water\n\n\n
+        It is recommended to take at least 2 liters per day\n\n\n
+        2.Regular fruit intake \n\n\n
+        Fruit consumption will increase water levels in the body thus making the body hydrated\n\n
+        3.Avoid direct sunlight \n\n\n
+        You should avoid direct sunlight on the body which causes sweating\n\n\n
+        4.Improves skin surface as water is required im making the skin build\n\n\n
+        5.Hydration cools th body from excessive heat thus making you feel refreshed\n\n\n
+        6.Strengthens immunity and improves digestion\n\n\n
+
+    </string>
+    <string name="Exercise">
+        Welcome to Exercise activity\n\n\n
+        1. Exercise improves health by boosting immunity \n\n\n
+        2.It helps one to perform large duties of work without fatigue\n\n\n
+        3.Exercise controls breathing to be smooth and efficient thus reducing breathing problems\n\n\n
+        4.It improves  digestion by clearing any blockage in the gut and digestion\n\n\n
+        5. Exercise clears the mind for straight thinking and powerful signal transmission in the body and digestion\n\n\n
+        6.It strengthens both bones and muscles making the body prone to injuries and digestion \n\n\n
+    </string>
+    <string name="Motivation">
+        Welcome to Motivation activity\n\n\n
+
+        1.We offer guidance to our community at large\n\n\n
+        2.We have counselling services at our offices at affordable fees\n\n\n
+        3.We give motivation to young people especially ou youths \n\n\n
+        4.We offer charitable tours to respective homes to relieve and motivate our customers\n\n\n
+        5.We include therapy and personal relaxations\n\n\n
+        6.We look forward to starting our new children home to care and motivate street children\n\n\n
+    </string>
+    <string name="goals">
+        Welcome to Weekly Goals activity\n\n
+        1.We help in setting ones weekly goals and achieving them at an affordable fee\n\n\n
+        2.Weekly goals help one to achieve success step by step without fail\n\n\n
+        3.It helps one clear challenges in small processive successions\n\n\n
+        4.Weekly goals show interest to achieve a certain objective\n\n\n
+        5.It helps to align personal interests with ambitions\n\n\n
+        6.You need to align your weekly goals with reality and dreams\n\n\n
+
+    </string>
+    <string name="Progress">
+        Welcome to Progress Activity activity\n\n\n
+        1.You need to track your progress to live to the fullest\n\n\n
+        2.Progress is achieved by making your daily plan on how to go about the day\n\n\n
+        3.It is advisable to seek guidance in our institution to track your health\n\n\n
+        4.It requires care especially in the health sector\n\n\n
+        5.Progress is a key attribute especially in the working sector\n\n\n
+        6.You can visit us to check tour progress in advance\n\n\n
+
+    </string>
+</resources>

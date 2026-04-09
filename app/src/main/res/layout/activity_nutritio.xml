@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".NutritioActivity">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="69dp"
+            android:background="#788AC8"
+            android:fontFamily="sans-serif-condensed-medium"
+            android:text="Nutrition Activity"
+            android:textAlignment="center"
+            android:textColor="#AEEA00"
+            android:textSize="40sp"
+
+            />
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="203dp"
+            android:src="@drawable/image6" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:text="@string/nutrition"
+            android:background="#788AC8"
+            android:textColor="#000000"/>
+
+    </LinearLayout>
+
+
+</ScrollView>
